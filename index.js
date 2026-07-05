@@ -16,8 +16,12 @@ app.use(express.json());
 app.use('/api/contact', contactRoutes);
 
 // Health check
-app.get('/api/health', (req, res) => {
-  res.json({ status: 'OK', message: 'Nandhini Portfolio API is running' });
+app.get("/", (req, res) => {
+  res.json({
+    status: "OK",
+    message: "Nandhini Portfolio Backend API is running 🚀",
+    health: "/api/health"
+  });
 });
 
 // MongoDB connection
